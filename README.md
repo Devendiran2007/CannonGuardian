@@ -20,6 +20,7 @@ In a shared cinematic universe, no single director can hold every past film's ca
 4. **Output** — Conflicts are surfaced first, then the full analysis.
 5. **Decision capture** — The director's actual decision (approve/revise/reject + notes) is retained back into Hindsight, so the next pitch benefits from it.
 6. **Reflect** — Every few decisions, the bank runs a `reflect()` call and consolidates raw decisions into standing patterns (e.g. "cost-free magic pitches consistently require revision").
+7. **Demo Video:** [https://drive.google.com/file/d/1Q2nyAQrkbYIy_GJBe7k2obPNvp2TLvZq/view?usp=sharing]
 
 ## Why Hindsight
 
