@@ -88,4 +88,6 @@ Every 3rd recorded decision automatically triggers a `reflect()` call and prints
 
 ## Team
 
-_[Add team member names here]_
+1. Devendiran K
+2. Hariharan R
+3. Sathappan T
